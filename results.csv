@@ -1,0 +1,28 @@
+#
+# Results on Thu, 09 Feb 2023 15:39:57 GMT
+# USER AGENT: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/109.0
+# Design number was non-random = 0
+#
+# Columns below this comment are as follows:
+# 1. Results reception time.
+# 2. MD5 hash of participant's IP address.
+# 3. Controller name.
+# 4. Order number of item.
+# 5. Inner element number.
+# 6. Label.
+# 7. Latin Square Group.
+# 8. Field name.
+# 9. Field value.
+1675957197,34695bb32dd90e147d25ea4fd994c949,Form,1,0,intro,NULL,name,test
+1675957197,34695bb32dd90e147d25ea4fd994c949,Form,1,0,intro,NULL,consent,yes
+1675957197,34695bb32dd90e147d25ea4fd994c949,Form,1,0,intro,NULL,credit,yes
+# 8. Question (NULL if none)..
+# 9. Answer.
+# 10. Whether or not answer was correct (NULL if N/A).
+# 11. Time taken to answer..
+1675957197,34695bb32dd90e147d25ea4fd994c949,Question,4,0,practice,NULL,John likes a book.,There is a movie that John likes.,0,1231
+1675957197,34695bb32dd90e147d25ea4fd994c949,Question,5,0,practice,NULL,John is a bachelor.,John is an unmarried man.,1,1230
+1675957197,34695bb32dd90e147d25ea4fd994c949,Question,6,0,exp-pass-item1,1,A book was liked by a boy.,A boy liked a book.,NULL,2982
+1675957197,34695bb32dd90e147d25ea4fd994c949,Question,10,0,control-item1,NULL,Only John was sick.,Everybody except John was sick.,NULL,1662
+1675957197,34695bb32dd90e147d25ea4fd994c949,Question,9,0,exp-active-item2,2,A woman watched a movie.,A woman watched a movie.,NULL,3739
+1675957197,34695bb32dd90e147d25ea4fd994c949,Question,11,0,filler-item1,NULL,I enjoyed a show.,I enjoyed something.,NULL,7259
